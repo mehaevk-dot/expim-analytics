@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.sqlite*
+.env
+.superpowers/
+.local/
+*.log
+*.tsbuildinfo
+.ruff_cache/

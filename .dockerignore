@@ -1,0 +1,14 @@
+**
+!package.json
+!package-lock.json
+!tsconfig.json
+!index.html
+!vite.config.ts
+!src/
+!src/**
+!app.py
+!ledger.py
+!schema.py
+!report.sql
+!test_api.py
+!requirements.txt
